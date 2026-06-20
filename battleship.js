@@ -21,182 +21,7 @@ __webpack_require__.r(__webpack_exports__);
 
 var ___CSS_LOADER_EXPORT___ = _node_modules_css_loader_dist_runtime_api_js__WEBPACK_IMPORTED_MODULE_1___default()((_node_modules_css_loader_dist_runtime_sourceMaps_js__WEBPACK_IMPORTED_MODULE_0___default()));
 // Module
-___CSS_LOADER_EXPORT___.push([module.id, `/* /* body {
-    width: 1920px;
-    height: 920px;
-    background-color: cornsilk;
-    margin: 0;
-}
-
-.content {
-    display: grid;
-    grid-template-columns: 1fr 1fr;
-    height: 920px;
-    width: 1920px;
-}
-
-.grid1 {
-    display: flex;
-    grid-column: 1/2;
-   /*  border: 3px solid firebrick; */
-   /* gap: 30px;
-}
-
-.grid2 {
-    grid-column: 2/3;
-    /* border: 3px solid black; 
-}
-.grid3 {
-    grid-column: 2/3;
-    
-    /* border: 3px solid black; 
-}
-.grid4 {
-    grid-column: 1/2;
-    /* border: 3px solid firebrick; 
-}
-
-.hidden {
-    display: none;
-}
-
-#start {
-   
-    margin-top: 140px; 
-    height: 60px;
-    width: 150px;
-    font-size: 25px;
-}
-
-#rotate {
-      margin-top: 300px;
-    
-    height: 60px;
-    width: 150px;
-    font-size: 25px;
-}
-
-.buttons {
-    display: flex;
-    height: 700px ;
-    flex-direction: column;
-}
-
-.box1 {
-    display: flex;
-    flex-wrap: wrap;
-    height: 700px;
-    width: 700px;
-    border: 1px solid blue;
-    margin-top: 120px;
-    margin-left: 100px;
-}
-
-
-.box2 {
-     
-    display: flex;
-    flex-wrap: wrap;
-    height: 700px;
-    width: 700px;
-    border: 1px solid purple;
-    margin-top: 120px;
-    margin-left: 100px;
-}
-
-.box4 {
-    display: flex;
-    flex-wrap: wrap;
-    height: 700px;
-    width: 700px;
-    border: 1px solid blue;
-    margin-top: 120px;
-    margin-left: 100px;
-}
-
-.square_collection1 {
-    display: flex;
-    box-sizing: border-box;
-    margin: 0;
-    padding: 0;
-   
-    align-items: center;
-    justify-content: center;
-    font-weight: bolder;
-    font-size: 30px;
-
-}
-
-.square_collection2 {
-    display: flex;
-    box-sizing: border-box;
-    margin: 0;
-    padding: 0;
-    align-items: center;
-    justify-content: center;
-    font-weight: bolder;
-    font-size: 30px;
-
-}
-
-.ship_holder {
-    display: flex;
-    flex-direction: column;
-    gap: 50px;
-    height: 870px;
-    width: 700px;
-    margin-top: 20px;
-    margin-left: 50px; 
-    border: 2px solid black;
-}
-
-.ship1 {
-    display: flex;
-    flex-direction: row;
-    width: 240px;
-    height: 60px;
-    border: 1px solid blue;
-    margin-left: 30px;
-    margin-top: 30px;
-}
-
-.ship1 > div {
-    /* height: 87.5px;
-    width: 87.5px; 
-    flex: 1;
-    border: 1px solid black;
-}
-
-.ship2 {
-    display: flex;
-    width: 180px;
-    height: 60px;
-    border: 1px solid blue;
-    margin-left: 30px;
-   /* margin-top: 30px; 
-}
-
-.ship2 > div {
-    flex: 1;
-    border: 1px solid black;
-}
-
-.ship3 {
-    display: flex;
-    
-    width: 120px;
-    height: 60px;
-    border: 1px solid blue;
-    margin-left: 30px;
-    /* margin-top: 30px; 
-}
-
-.ship3 > div {
-    flex: 1;
-    border: 1px solid black;
-}
-
-/* --- 1. COLOR PALETTE (Change these to tweak the whole game!) --- */
+___CSS_LOADER_EXPORT___.push([module.id, `
 :root {
     --bg-deep-water: #0f172a;
     --bg-panel: #1e293b;
@@ -207,11 +32,11 @@ ___CSS_LOADER_EXPORT___.push([module.id, `/* /* body {
     --text-light: #f8fafc;
 }
 
-/* --- 2. MAIN LAYOUT (Dimensions untouched) --- */
+
 body {
     width: 1920px;
     height: 920px;
-    background-color: var(--bg-deep-water); /* Swapped cornsilk for deep blue */
+    background-color: var(--bg-deep-water); 
     color: var(--text-light);
     font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
     margin: 0;
@@ -242,7 +67,7 @@ body {
     display: none;
 }
 
-/* --- 3. MODERN BUTTONS --- */
+
 .buttons {
     display: flex;
     height: 700px;
@@ -252,15 +77,15 @@ body {
 #start, #rotate {
     height: 60px;
     width: 150px;
-    font-size: 20px; /* Scaled down slightly to fit the bold font */
+    font-size: 20px; 
     font-weight: bold;
     text-transform: uppercase;
     letter-spacing: 1px;
     color: white;
     background-color: var(--button-main);
     border: none;
-    border-radius: 8px; /* Rounded corners */
-    box-shadow: 0 6px 0 #2563eb, 0 10px 15px rgba(0,0,0,0.3); /* 3D pop effect */
+    border-radius: 8px; 
+    box-shadow: 0 6px 0 #2563eb, 0 10px 15px rgba(0,0,0,0.3); 
     cursor: pointer;
     transition: all 0.1s ease;
 }
@@ -277,33 +102,33 @@ body {
     background-color: var(--button-hover);
 }
 
-/* Press animation */
+
 #start:active, #rotate:active {
     transform: translateY(6px);
     box-shadow: 0 0 0 #2563eb, 0 4px 6px rgba(0,0,0,0.3);
 }
 
-/* --- 4. RADAR BOARDS --- */
+
 .box1, .box2, .box4 {
     display: flex;
     flex-wrap: wrap;
     height: 700px;
     width: 700px;
-    background-color: var(--bg-panel); /* Dark panel background */
+    background-color: var(--bg-panel); 
     border: 3px solid var(--grid-line);
     border-radius: 6px;
-    box-shadow: 0 15px 25px rgba(0,0,0,0.5); /* Drops a heavy shadow behind the boards */
+    box-shadow: 0 15px 25px rgba(0,0,0,0.5); 
     margin-top: 120px;
     margin-left: 100px;
-    overflow: hidden; /* Keeps the squares from poking outside the rounded corners */
+    overflow: hidden; 
 }
 
-/* Turn the enemy board into a target area */
+
 .box2 {
     cursor: crosshair;
 }
 
-/* --- 5. GRID SQUARES --- */
+
 .square_collection1, .square_collection2 {
     display: flex;
     box-sizing: border-box;
@@ -313,20 +138,20 @@ body {
     justify-content: center;
     font-weight: bolder;
     font-size: 30px;
-    border: 1px solid var(--grid-line); /* Soft grid lines */
+    border: 1px solid var(--grid-line); 
     transition: background-color 0.2s ease, transform 0.1s ease;
 }
 
-/* Add a hover effect ONLY to the enemy board squares so it feels interactive */
+
 .square_collection2:hover {
     background-color: rgba(255, 255, 255, 0.1);
 }
 
 .square_collection2:active {
-    transform: scale(0.95); /* Tiny click indent */
+    transform: scale(0.95); 
 }
 
-/* --- 6. THE FLEET --- */
+
 .ship_holder {
     display: flex;
     flex-direction: column;
@@ -335,31 +160,31 @@ body {
     width: 700px;
     margin-top: 20px;
     margin-left: 50px; 
-    /* Removed the black border for a cleaner look */
+   
 }
 
-/* Grouped ship base styles */
+
 .ship1, .ship2, .ship3 {
     display: flex;
     background-color: var(--ship-color);
-    border-radius: 30px; /* Turns them into rounded pill-shapes */
-    box-shadow: inset 0 -4px 6px rgba(0,0,0,0.3), 0 5px 10px rgba(0,0,0,0.4); /* 3D lighting */
+    border-radius: 30px; 
+    box-shadow: inset 0 -4px 6px rgba(0,0,0,0.3), 0 5px 10px rgba(0,0,0,0.4); 
     cursor: grab;
     transition: transform 0.2s ease;
-    /* Borders removed to rely on shadows instead */
+   
 }
 
 .ship1 { width: 240px; height: 60px; margin-left: 30px; margin-top: 30px; }
 .ship2 { width: 180px; height: 60px; margin-left: 30px; }
 .ship3 { width: 120px; height: 60px; margin-left: 30px; }
 
-/* The individual blocks inside the ships */
+
 .ship1 > div, .ship2 > div, .ship3 > div {
     flex: 1;
-    border-right: 2px solid rgba(0,0,0,0.2); /* Subtle divider between ship sections */
+    border-right: 2px solid rgba(0,0,0,0.2); 
 }
 
-/* Removes the divider on the very last block of each ship */
+
 .ship1 > div:last-child, .ship2 > div:last-child, .ship3 > div:last-child {
     border-right: none; 
 }
@@ -374,29 +199,29 @@ body {
   left: 0;
   width: 100vw;
   height: 100vh;
-  background-color: rgba(15, 23, 42, 0.85); /* Matches your dark sea theme */
-  backdrop-filter: blur(4px); /* Blurs the game board behind it */
+  background-color: rgba(15, 23, 42, 0.85); 
+  backdrop-filter: blur(4px); 
   display: flex;
   justify-content: center;
   align-items: center;
-  z-index: 1000; /* Ensures it sits on top of absolutely everything */
+  z-index: 1000; 
   animation: fadeIn 0.5s ease-out;
 }
 
-/* The actual pop-up box */
+
 .victory-modal {
   background-color: var(--bg-panel);
   border: 3px solid var(--button-main);
   border-radius: 12px;
   padding: 60px 100px;
   text-align: center;
-  box-shadow: 0 25px 50px rgba(0, 0, 0, 0.5), 0 0 40px rgba(59, 130, 246, 0.3); /* Creates a glowing effect */
-  animation: popIn 0.5s cubic-bezier(0.175, 0.885, 0.32, 1.275); /* A bouncy pop-in effect */
+  box-shadow: 0 25px 50px rgba(0, 0, 0, 0.5), 0 0 40px rgba(59, 130, 246, 0.3); 
+  animation: popIn 0.5s cubic-bezier(0.175, 0.885, 0.32, 1.275); 
 }
 
 .victory-modal h1 {
   font-size: 3rem;
-  color: #fbbf24; /* A victory gold color */
+  color: #fbbf24; 
   margin: 0 0 10px 0;
   text-transform: uppercase;
   letter-spacing: 4px;
@@ -411,7 +236,7 @@ body {
 }
 
 .restart-btn {
-  /* Inherits from your other buttons, but made a bit larger */
+ 
   font-size: 1.5rem;
   padding: 15px 40px;
   background-color: var(--button-main);
@@ -432,7 +257,7 @@ body {
   transform: translateY(6px);
   box-shadow: 0 0 0 #2563eb;
 }
-  `, "",{"version":3,"sources":["webpack://./src/style.css"],"names":[],"mappings":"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","sourcesContent":["/* /* body {\n    width: 1920px;\n    height: 920px;\n    background-color: cornsilk;\n    margin: 0;\n}\n\n.content {\n    display: grid;\n    grid-template-columns: 1fr 1fr;\n    height: 920px;\n    width: 1920px;\n}\n\n.grid1 {\n    display: flex;\n    grid-column: 1/2;\n   /*  border: 3px solid firebrick; */\n   /* gap: 30px;\n}\n\n.grid2 {\n    grid-column: 2/3;\n    /* border: 3px solid black; \n}\n.grid3 {\n    grid-column: 2/3;\n    \n    /* border: 3px solid black; \n}\n.grid4 {\n    grid-column: 1/2;\n    /* border: 3px solid firebrick; \n}\n\n.hidden {\n    display: none;\n}\n\n#start {\n   \n    margin-top: 140px; \n    height: 60px;\n    width: 150px;\n    font-size: 25px;\n}\n\n#rotate {\n      margin-top: 300px;\n    \n    height: 60px;\n    width: 150px;\n    font-size: 25px;\n}\n\n.buttons {\n    display: flex;\n    height: 700px ;\n    flex-direction: column;\n}\n\n.box1 {\n    display: flex;\n    flex-wrap: wrap;\n    height: 700px;\n    width: 700px;\n    border: 1px solid blue;\n    margin-top: 120px;\n    margin-left: 100px;\n}\n\n\n.box2 {\n     \n    display: flex;\n    flex-wrap: wrap;\n    height: 700px;\n    width: 700px;\n    border: 1px solid purple;\n    margin-top: 120px;\n    margin-left: 100px;\n}\n\n.box4 {\n    display: flex;\n    flex-wrap: wrap;\n    height: 700px;\n    width: 700px;\n    border: 1px solid blue;\n    margin-top: 120px;\n    margin-left: 100px;\n}\n\n.square_collection1 {\n    display: flex;\n    box-sizing: border-box;\n    margin: 0;\n    padding: 0;\n   \n    align-items: center;\n    justify-content: center;\n    font-weight: bolder;\n    font-size: 30px;\n\n}\n\n.square_collection2 {\n    display: flex;\n    box-sizing: border-box;\n    margin: 0;\n    padding: 0;\n    align-items: center;\n    justify-content: center;\n    font-weight: bolder;\n    font-size: 30px;\n\n}\n\n.ship_holder {\n    display: flex;\n    flex-direction: column;\n    gap: 50px;\n    height: 870px;\n    width: 700px;\n    margin-top: 20px;\n    margin-left: 50px; \n    border: 2px solid black;\n}\n\n.ship1 {\n    display: flex;\n    flex-direction: row;\n    width: 240px;\n    height: 60px;\n    border: 1px solid blue;\n    margin-left: 30px;\n    margin-top: 30px;\n}\n\n.ship1 > div {\n    /* height: 87.5px;\n    width: 87.5px; \n    flex: 1;\n    border: 1px solid black;\n}\n\n.ship2 {\n    display: flex;\n    width: 180px;\n    height: 60px;\n    border: 1px solid blue;\n    margin-left: 30px;\n   /* margin-top: 30px; \n}\n\n.ship2 > div {\n    flex: 1;\n    border: 1px solid black;\n}\n\n.ship3 {\n    display: flex;\n    \n    width: 120px;\n    height: 60px;\n    border: 1px solid blue;\n    margin-left: 30px;\n    /* margin-top: 30px; \n}\n\n.ship3 > div {\n    flex: 1;\n    border: 1px solid black;\n}\n\n/* --- 1. COLOR PALETTE (Change these to tweak the whole game!) --- */\n:root {\n    --bg-deep-water: #0f172a;\n    --bg-panel: #1e293b;\n    --grid-line: #334155;\n    --ship-color: #64748b;\n    --button-main: #3b82f6;\n    --button-hover: #60a5fa;\n    --text-light: #f8fafc;\n}\n\n/* --- 2. MAIN LAYOUT (Dimensions untouched) --- */\nbody {\n    width: 1920px;\n    height: 920px;\n    background-color: var(--bg-deep-water); /* Swapped cornsilk for deep blue */\n    color: var(--text-light);\n    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;\n    margin: 0;\n}\n\n.content {\n    display: grid;\n    grid-template-columns: 1fr 1fr;\n    height: 920px;\n    width: 1920px;\n}\n\n.grid1 {\n    display: flex;\n    grid-column: 1/2;\n    gap: 30px;\n}\n\n.grid2, .grid3 {\n    grid-column: 2/3;\n}\n\n.grid4 {\n    grid-column: 1/2;\n}\n\n.hidden {\n    display: none;\n}\n\n/* --- 3. MODERN BUTTONS --- */\n.buttons {\n    display: flex;\n    height: 700px;\n    flex-direction: column;\n}\n\n#start, #rotate {\n    height: 60px;\n    width: 150px;\n    font-size: 20px; /* Scaled down slightly to fit the bold font */\n    font-weight: bold;\n    text-transform: uppercase;\n    letter-spacing: 1px;\n    color: white;\n    background-color: var(--button-main);\n    border: none;\n    border-radius: 8px; /* Rounded corners */\n    box-shadow: 0 6px 0 #2563eb, 0 10px 15px rgba(0,0,0,0.3); /* 3D pop effect */\n    cursor: pointer;\n    transition: all 0.1s ease;\n}\n\n#start {\n    margin-top: 140px; \n}\n\n#rotate {\n    margin-top: 300px;\n}\n\n#start:hover, #rotate:hover {\n    background-color: var(--button-hover);\n}\n\n/* Press animation */\n#start:active, #rotate:active {\n    transform: translateY(6px);\n    box-shadow: 0 0 0 #2563eb, 0 4px 6px rgba(0,0,0,0.3);\n}\n\n/* --- 4. RADAR BOARDS --- */\n.box1, .box2, .box4 {\n    display: flex;\n    flex-wrap: wrap;\n    height: 700px;\n    width: 700px;\n    background-color: var(--bg-panel); /* Dark panel background */\n    border: 3px solid var(--grid-line);\n    border-radius: 6px;\n    box-shadow: 0 15px 25px rgba(0,0,0,0.5); /* Drops a heavy shadow behind the boards */\n    margin-top: 120px;\n    margin-left: 100px;\n    overflow: hidden; /* Keeps the squares from poking outside the rounded corners */\n}\n\n/* Turn the enemy board into a target area */\n.box2 {\n    cursor: crosshair;\n}\n\n/* --- 5. GRID SQUARES --- */\n.square_collection1, .square_collection2 {\n    display: flex;\n    box-sizing: border-box;\n    margin: 0;\n    padding: 0;\n    align-items: center;\n    justify-content: center;\n    font-weight: bolder;\n    font-size: 30px;\n    border: 1px solid var(--grid-line); /* Soft grid lines */\n    transition: background-color 0.2s ease, transform 0.1s ease;\n}\n\n/* Add a hover effect ONLY to the enemy board squares so it feels interactive */\n.square_collection2:hover {\n    background-color: rgba(255, 255, 255, 0.1);\n}\n\n.square_collection2:active {\n    transform: scale(0.95); /* Tiny click indent */\n}\n\n/* --- 6. THE FLEET --- */\n.ship_holder {\n    display: flex;\n    flex-direction: column;\n    gap: 50px;\n    height: 870px;\n    width: 700px;\n    margin-top: 20px;\n    margin-left: 50px; \n    /* Removed the black border for a cleaner look */\n}\n\n/* Grouped ship base styles */\n.ship1, .ship2, .ship3 {\n    display: flex;\n    background-color: var(--ship-color);\n    border-radius: 30px; /* Turns them into rounded pill-shapes */\n    box-shadow: inset 0 -4px 6px rgba(0,0,0,0.3), 0 5px 10px rgba(0,0,0,0.4); /* 3D lighting */\n    cursor: grab;\n    transition: transform 0.2s ease;\n    /* Borders removed to rely on shadows instead */\n}\n\n.ship1 { width: 240px; height: 60px; margin-left: 30px; margin-top: 30px; }\n.ship2 { width: 180px; height: 60px; margin-left: 30px; }\n.ship3 { width: 120px; height: 60px; margin-left: 30px; }\n\n/* The individual blocks inside the ships */\n.ship1 > div, .ship2 > div, .ship3 > div {\n    flex: 1;\n    border-right: 2px solid rgba(0,0,0,0.2); /* Subtle divider between ship sections */\n}\n\n/* Removes the divider on the very last block of each ship */\n.ship1 > div:last-child, .ship2 > div:last-child, .ship3 > div:last-child {\n    border-right: none; \n}\n\n.ship1:active, .ship2:active, .ship3:active {\n    cursor: grabbing;\n}\n\n.victory-overlay {\n  position: fixed;\n  top: 0;\n  left: 0;\n  width: 100vw;\n  height: 100vh;\n  background-color: rgba(15, 23, 42, 0.85); /* Matches your dark sea theme */\n  backdrop-filter: blur(4px); /* Blurs the game board behind it */\n  display: flex;\n  justify-content: center;\n  align-items: center;\n  z-index: 1000; /* Ensures it sits on top of absolutely everything */\n  animation: fadeIn 0.5s ease-out;\n}\n\n/* The actual pop-up box */\n.victory-modal {\n  background-color: var(--bg-panel);\n  border: 3px solid var(--button-main);\n  border-radius: 12px;\n  padding: 60px 100px;\n  text-align: center;\n  box-shadow: 0 25px 50px rgba(0, 0, 0, 0.5), 0 0 40px rgba(59, 130, 246, 0.3); /* Creates a glowing effect */\n  animation: popIn 0.5s cubic-bezier(0.175, 0.885, 0.32, 1.275); /* A bouncy pop-in effect */\n}\n\n.victory-modal h1 {\n  font-size: 3rem;\n  color: #fbbf24; /* A victory gold color */\n  margin: 0 0 10px 0;\n  text-transform: uppercase;\n  letter-spacing: 4px;\n  text-shadow: 0 4px 10px rgba(251, 191, 36, 0.3);\n}\n\n.victory-modal h2 {\n  font-size: 2rem;\n  color: var(--text-light);\n  margin: 0 0 40px 0;\n  font-weight: 400;\n}\n\n.restart-btn {\n  /* Inherits from your other buttons, but made a bit larger */\n  font-size: 1.5rem;\n  padding: 15px 40px;\n  background-color: var(--button-main);\n  color: white;\n  border: none;\n  border-radius: 8px;\n  font-weight: bold;\n  cursor: pointer;\n  box-shadow: 0 6px 0 #2563eb;\n  transition: all 0.1s ease;\n}\n\n.restart-btn:hover {\n  background-color: var(--button-hover);\n}\n\n.restart-btn:active {\n  transform: translateY(6px);\n  box-shadow: 0 0 0 #2563eb;\n}\n  "],"sourceRoot":""}]);
+  `, "",{"version":3,"sources":["webpack://./src/style.css"],"names":[],"mappings":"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","sourcesContent":["\n:root {\n    --bg-deep-water: #0f172a;\n    --bg-panel: #1e293b;\n    --grid-line: #334155;\n    --ship-color: #64748b;\n    --button-main: #3b82f6;\n    --button-hover: #60a5fa;\n    --text-light: #f8fafc;\n}\n\n\nbody {\n    width: 1920px;\n    height: 920px;\n    background-color: var(--bg-deep-water); \n    color: var(--text-light);\n    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;\n    margin: 0;\n}\n\n.content {\n    display: grid;\n    grid-template-columns: 1fr 1fr;\n    height: 920px;\n    width: 1920px;\n}\n\n.grid1 {\n    display: flex;\n    grid-column: 1/2;\n    gap: 30px;\n}\n\n.grid2, .grid3 {\n    grid-column: 2/3;\n}\n\n.grid4 {\n    grid-column: 1/2;\n}\n\n.hidden {\n    display: none;\n}\n\n\n.buttons {\n    display: flex;\n    height: 700px;\n    flex-direction: column;\n}\n\n#start, #rotate {\n    height: 60px;\n    width: 150px;\n    font-size: 20px; \n    font-weight: bold;\n    text-transform: uppercase;\n    letter-spacing: 1px;\n    color: white;\n    background-color: var(--button-main);\n    border: none;\n    border-radius: 8px; \n    box-shadow: 0 6px 0 #2563eb, 0 10px 15px rgba(0,0,0,0.3); \n    cursor: pointer;\n    transition: all 0.1s ease;\n}\n\n#start {\n    margin-top: 140px; \n}\n\n#rotate {\n    margin-top: 300px;\n}\n\n#start:hover, #rotate:hover {\n    background-color: var(--button-hover);\n}\n\n\n#start:active, #rotate:active {\n    transform: translateY(6px);\n    box-shadow: 0 0 0 #2563eb, 0 4px 6px rgba(0,0,0,0.3);\n}\n\n\n.box1, .box2, .box4 {\n    display: flex;\n    flex-wrap: wrap;\n    height: 700px;\n    width: 700px;\n    background-color: var(--bg-panel); \n    border: 3px solid var(--grid-line);\n    border-radius: 6px;\n    box-shadow: 0 15px 25px rgba(0,0,0,0.5); \n    margin-top: 120px;\n    margin-left: 100px;\n    overflow: hidden; \n}\n\n\n.box2 {\n    cursor: crosshair;\n}\n\n\n.square_collection1, .square_collection2 {\n    display: flex;\n    box-sizing: border-box;\n    margin: 0;\n    padding: 0;\n    align-items: center;\n    justify-content: center;\n    font-weight: bolder;\n    font-size: 30px;\n    border: 1px solid var(--grid-line); \n    transition: background-color 0.2s ease, transform 0.1s ease;\n}\n\n\n.square_collection2:hover {\n    background-color: rgba(255, 255, 255, 0.1);\n}\n\n.square_collection2:active {\n    transform: scale(0.95); \n}\n\n\n.ship_holder {\n    display: flex;\n    flex-direction: column;\n    gap: 50px;\n    height: 870px;\n    width: 700px;\n    margin-top: 20px;\n    margin-left: 50px; \n   \n}\n\n\n.ship1, .ship2, .ship3 {\n    display: flex;\n    background-color: var(--ship-color);\n    border-radius: 30px; \n    box-shadow: inset 0 -4px 6px rgba(0,0,0,0.3), 0 5px 10px rgba(0,0,0,0.4); \n    cursor: grab;\n    transition: transform 0.2s ease;\n   \n}\n\n.ship1 { width: 240px; height: 60px; margin-left: 30px; margin-top: 30px; }\n.ship2 { width: 180px; height: 60px; margin-left: 30px; }\n.ship3 { width: 120px; height: 60px; margin-left: 30px; }\n\n\n.ship1 > div, .ship2 > div, .ship3 > div {\n    flex: 1;\n    border-right: 2px solid rgba(0,0,0,0.2); \n}\n\n\n.ship1 > div:last-child, .ship2 > div:last-child, .ship3 > div:last-child {\n    border-right: none; \n}\n\n.ship1:active, .ship2:active, .ship3:active {\n    cursor: grabbing;\n}\n\n.victory-overlay {\n  position: fixed;\n  top: 0;\n  left: 0;\n  width: 100vw;\n  height: 100vh;\n  background-color: rgba(15, 23, 42, 0.85); \n  backdrop-filter: blur(4px); \n  display: flex;\n  justify-content: center;\n  align-items: center;\n  z-index: 1000; \n  animation: fadeIn 0.5s ease-out;\n}\n\n\n.victory-modal {\n  background-color: var(--bg-panel);\n  border: 3px solid var(--button-main);\n  border-radius: 12px;\n  padding: 60px 100px;\n  text-align: center;\n  box-shadow: 0 25px 50px rgba(0, 0, 0, 0.5), 0 0 40px rgba(59, 130, 246, 0.3); \n  animation: popIn 0.5s cubic-bezier(0.175, 0.885, 0.32, 1.275); \n}\n\n.victory-modal h1 {\n  font-size: 3rem;\n  color: #fbbf24; \n  margin: 0 0 10px 0;\n  text-transform: uppercase;\n  letter-spacing: 4px;\n  text-shadow: 0 4px 10px rgba(251, 191, 36, 0.3);\n}\n\n.victory-modal h2 {\n  font-size: 2rem;\n  color: var(--text-light);\n  margin: 0 0 40px 0;\n  font-weight: 400;\n}\n\n.restart-btn {\n \n  font-size: 1.5rem;\n  padding: 15px 40px;\n  background-color: var(--button-main);\n  color: white;\n  border: none;\n  border-radius: 8px;\n  font-weight: bold;\n  cursor: pointer;\n  box-shadow: 0 6px 0 #2563eb;\n  transition: all 0.1s ease;\n}\n\n.restart-btn:hover {\n  background-color: var(--button-hover);\n}\n\n.restart-btn:active {\n  transform: translateY(6px);\n  box-shadow: 0 0 0 #2563eb;\n}\n  "],"sourceRoot":""}]);
 // Exports
 /* harmony default export */ const __WEBPACK_DEFAULT_EXPORT__ = (___CSS_LOADER_EXPORT___);
 
